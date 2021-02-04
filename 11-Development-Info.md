@@ -21,6 +21,9 @@ _NOTE: Requires Docker installed locally_
 
     #Set Steam WebAPI Key
     STEAM_APIKEY=Your_Steam_WebAPI_Token
+
+    # Some Alphanumeric String used for DB encryption (Must be 32 chars)
+    SECRET=Your_DB_Secret
    ```
 3. run the project 
   1. using docker compose
