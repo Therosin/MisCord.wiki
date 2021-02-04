@@ -20,4 +20,4 @@
    * you can check all added servers and their serverId at any time using `{prefix} server-list`
 
 Now the Basic configuration is done. you can now use any other listed commands by specifying the serverId of the server to act on.
- > NOTE: use {prefix} help to get a list of all commands
+ > NOTE: use `{prefix} help` to get a list of all commands
